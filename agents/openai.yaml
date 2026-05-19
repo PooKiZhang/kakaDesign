@@ -1,0 +1,7 @@
+interface:
+  display_name: "Figma UI Image Design"
+  short_description: "GPT-Image-2 to editable Figma UI"
+  default_prompt: "Use $figma-ui-image-design to recreate this UI in Figma: inspect existing Figma text and color styles first and reuse matching styles; if no matching text style exists, use PingFang SC / 苹方简体 and match the uploaded image's font size, weight, line height, and color directly; analyze the screenshot with box-model thinking; rebuild frames, lists, chips, cards, controls, and text natively; detect every image-like subject such as robots, mascots, illustrations, colorful icons, photos, and complex background details; crop each subject first; send each crop to image_2/GPT-Image-2 as image-to-image reference to generate a subject-only transparent PNG; place those PNGs into named Figma image slots; do not create a typography/color spec panel unless explicitly requested."
+
+policy:
+  allow_implicit_invocation: true
